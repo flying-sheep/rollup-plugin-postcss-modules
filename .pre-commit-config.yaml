@@ -10,6 +10,6 @@ repos:
     hooks:
       - id: biome-check
   - repo: https://github.com/jolars/panache-pre-commit
-    rev: v3.18.0
+    rev: v3.19.0
     hooks:
       - id: panache-format
